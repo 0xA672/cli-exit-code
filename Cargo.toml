@@ -1,6 +1,6 @@
 [package]
 name = "cli-exit-code"
-version = "0.1.1"
+version = "0.2.0"
 edition = "2021"
 description = "clap-compatible exit codes (0 ok, 1 error, 2 usage). Not sysexits 64; for that use the `exitcode` crate."
 license = "MIT OR Apache-2.0"
